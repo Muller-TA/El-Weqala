@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-alt: var(--alt);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-onaccent: var(--onaccent);
+  --color-bar: var(--bar);
+  --color-onbar: var(--onbar);
+  --color-tag: var(--tag);
+  --color-ontag: var(--ontag);
+  --color-danger: var(--danger);
+  --font-sans: "Poppins", system-ui, sans-serif;
+}
+
+@theme {
+  --radius-ui: 4px;
+}
+
+:root,
+[data-theme="blue"] {
+  --bg: #ffffff;
+  --alt: #f1f5fb;
+  --ink: #0f1a2e;
+  --mute: #5d6b85;
+  --line: #dde6f3;
+  --accent: #1d6fe8;
+  --onaccent: #ffffff;
+  --bar: #0b1b3a;
+  --onbar: #ffffff;
+  --tag: #f59e0b;
+  --ontag: #2a1800;
+  --danger: #d92d20;
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
